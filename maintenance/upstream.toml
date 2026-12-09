@@ -9,6 +9,8 @@ revision = "2b2fb660e59208154bdec06970ea7dbc2df8aa1a"
 version = "0.1.1"
 issue = "https://github.com/noctalia-dev/community-plugins/issues/1247"
 pull_request = "https://github.com/noctalia-dev/community-plugins/pull/1248"
+# 仅采用此 PR 的按钮能力判断；它不是已合入的上游基线。
+patch_revision = "475d13837d27dbd03cb554e44b5ac13c4ddf64ea"
 
 [tools]
 repository = "https://github.com/noctalia-dev/community-plugins"

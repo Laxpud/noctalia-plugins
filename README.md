@@ -1,6 +1,6 @@
 # Laxpud 的 Noctalia 插件
 
-这是自用的精简插件源，当前收录 [Udiskie Manager](udiskie/README.md) 定制版。基于 Noctalia v5.4.1 / plugin API 43，保留原作者 aristides、MIT 许可证及 `aristides/udiskie` ID。
+这是自用的精简插件源，当前收录 [Udiskie Manager](udiskie/README.md) 定制版。当前定制仅包含按设备能力显示原有 Eject / Power Off 按钮、调用 `udiskie-*` 时前置 `LC_ALL=C LANGUAGE=C`（绕过中文日志格式 bug 并保证错误解析），以及简体中文翻译；其余服务命令和挂载/卸载逻辑沿用上游。基于 Noctalia v5.4.1+ / plugin API 43，保留原作者 aristides、MIT 许可证及 `aristides/udiskie` ID。
 
 ## 安装和更新
 
